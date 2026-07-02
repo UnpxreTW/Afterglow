@@ -1,0 +1,14 @@
+# REUSE 設定：批次涵蓋無法掛 inline SPDX header 的設定 / 文件檔。
+# 授權全文見 LICENSES/。
+version = 1
+
+[[annotations]]
+path = [
+	".gitignore",
+	"README.md",
+	"docs/CODEOWNERS",
+	"docs/SECURITY.md",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Unpxre (GitHub: UnpxreTW)"
+SPDX-License-Identifier = "FSL-1.1-ALv2"
